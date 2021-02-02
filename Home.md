@@ -1,1 +1,1 @@
-Welcome to the Project_Tech_HVA wiki!
+Welkom op mijn wiki voor Project Tech! Hierin zal ik per week beschrijven wat ik voor een vak heb gedaan.
