@@ -1,4 +1,4 @@
-In week1 heb ik kennis gemaakt met het blok en zijn vakken. Hiervoor heb ik al wat voorbereiding gedaan zoals de terminal werkend krijgen met Ubuntu, dit GitHub account gekoppeld en Node geinstalleerd.
+In week 1 heb ik kennis gemaakt met het blok en zijn vakken. Hiervoor heb ik al wat voorbereiding gedaan zoals de terminal werkend krijgen met Ubuntu, dit GitHub account gekoppeld en Node geïnstalleerd.
 
 Daarna heb ik lessen gevolgd waarna ik opdrachten gemaakt heb
 
