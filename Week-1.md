@@ -9,7 +9,7 @@ Daarna heb ik deze wiki pagina geschreven en de artikelen gelezen. De informatie
 
 Hierna ben ik begonnen met het bedenken van een concept. Ik heb dit gedaan door middel van Job Stories en aan de hand daarvan heb ik requirements opgesteld. Dit is wat ik gemaakt heb:
 
-**job stories:**
+**Job stories:**
 
 Wanneer ik mij ga registreren, wil ik niet alle info gelijk in hoeven te vullen behalve mijn inloggegevens en naam, zodat ik op een later moment dit nog toe kan voegen.
 
@@ -22,7 +22,7 @@ Wanneer ik iemand like of niet, wil ik dit terug kunnen veranderen, zodat als ik
 Wanneer ik mijn account aanpas, wil ik zelf aangeven welke informatie ik af wil beelden, zodat ik niet alle vooraf aangemaakte vragen voor mijn account hoef te beantwoorden.
 
 
-**requirements:**
+**Requirements:**
 
 register en login
 account customization (vragen beantwoorden, beschrijving, naam, profielfoto’s)
@@ -30,7 +30,7 @@ mensen kunnen liken/disliken
 kunnen matchen met andere mensen
 like/dislike terug kunnen draaien
 
-**doelgroep:**
+**Doelgroep:**
 
 gamers op welke console ze spelen (playstation, xbox, pc)
 
