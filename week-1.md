@@ -31,5 +31,6 @@ kunnen matchen met andere mensen
 like/dislike terug kunnen draaien
 
 **doelgroep:**
+
 gamers op welke console ze spelen (playstation, xbox, pc)
 
