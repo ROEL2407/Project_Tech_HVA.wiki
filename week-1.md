@@ -10,6 +10,7 @@ Daarna heb ik deze wiki pagina geschreven en de artikelen gelezen. De informatie
 Hierna ben ik begonnen met het bedenken van een concept. Ik heb dit gedaan door middel van Job Stories en aan de hand daarvan heb ik requirements opgesteld. Dit is wat ik gemaakt heb:
 
 **job stories:**
+
 Wanneer ik mij ga registreren, wil ik niet alle info gelijk in hoeven te vullen behalve mijn inloggegevens en naam, zodat ik op een later moment dit nog toe kan voegen.
 
 Wanneer ik match met iemand, wil ik kunnen beginnen met een ingebouwde vraag, zodat dit het gesprek wat minder awkward maakt.
@@ -22,6 +23,7 @@ Wanneer ik mijn account aanpas, wil ik zelf aangeven welke informatie ik af wil 
 
 
 **requirements:**
+
 register en login
 account customization (vragen beantwoorden, beschrijving, naam, profielfoto’s)
 mensen kunnen liken/disliken
