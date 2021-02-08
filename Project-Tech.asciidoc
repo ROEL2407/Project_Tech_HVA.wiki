@@ -41,4 +41,4 @@ gamers op welke console ze spelen (playstation, xbox, pc)
 
 
 **Schetsen:**
-image:https://github.com/ROEL2407/Project_Tech_HVA/blob/master/images/SwiftScan%203%20feb.%202021%2013.34.jpg[snelle schets van mijn concept]
+image:https://github.com/ROEL2407/Project_Tech_HVA/blob/master/images/SwiftScan%203%20feb.%202021%2013.34.jpg[snelle schets van mijn concept]app:stv_state_drawable2_rotate="90"
