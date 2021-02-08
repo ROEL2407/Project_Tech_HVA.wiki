@@ -26,9 +26,13 @@ Wanneer ik mijn account aanpas, wil ik zelf aangeven welke informatie ik af wil 
 **Requirements:**
 
 register en login
+
 account customization (vragen beantwoorden, beschrijving, naam, profielfoto’s)
+
 mensen kunnen liken/disliken
+
 kunnen matchen met andere mensen
+
 like/dislike terug kunnen draaien
 
 **Doelgroep:**
