@@ -1,7 +1,8 @@
 # Frontend
 Voor frontend heb ik 3 hoofdstukken gelezen:
 
-Chapter 4: Data Structures: Objects and Arrays
+**Chapter 4: Data Structures: Objects and Arrays**
+
 Numbers, Booleans, and strings are the atoms that data structures are built from.
 
 Strings can have any length.
