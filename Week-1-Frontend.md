@@ -76,7 +76,7 @@ URL: Uniform Resource Locator
 
  An HTML document contains text, as well as tags that give structure to the text, describing things such as links, paragraphs, and headings.
 
-The head contains information about the document, and the body contains the document itself. In this case, the head declares that the title of this document is “My home page” and that it uses the UTF-8 encoding, which is a way to encode Unicode text as binary data. The document’s body contains a heading ("<h1>", meaning “heading 1”—"<h2>" to "<h6>" produce subheadings) and two paragraphs ("<p>").
+The head contains information about the document, and the body contains the document itself. In this case, the head declares that the title of this document is “My home page” and that it uses the UTF-8 encoding, which is a way to encode Unicode text as binary data. The document’s body contains a heading (in <>, h1, meaning “heading 1”— h2 to h6 produce subheadings) and two paragraphs (p).
 
 You can load ES modules in the browser by giving your script tag a type="module" attribute. Such modules can depend on other modules by using URLs relative to themselves as module names in import declarations.
 
