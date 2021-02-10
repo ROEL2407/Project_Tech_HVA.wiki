@@ -86,7 +86,7 @@ Isolating a programming environment in this way is called sandboxing. The progra
 Browser war:
 Mosaic -> few years -> Netscape -> Internet Explorer -> Mozilla Firefox -> Chrome and Safari
 
-Chapter 14: The Document Object Model
+**Chapter 14: The Document Object Model**
 
 DOM = Document Object Model
 
