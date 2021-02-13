@@ -1,3 +1,7 @@
+# Inhoudsopgave:<br />
+[Week 1](#-Week-1)<br />
+[Week 2](#-Week-2)<br />
+[Week 3](#-Week-3)<br />
 # Week 1
 
 In week 1 heb ik kennis gemaakt met het blok en zijn vakken. Hiervoor heb ik al wat voorbereiding gedaan zoals de terminal werkend krijgen met Ubuntu, dit GitHub account gekoppeld en Node geïnstalleerd.
@@ -42,3 +46,7 @@ gamers op welke console ze spelen (playstation, xbox, pc)
 
 **Schetsen:**
 image:https://github.com/ROEL2407/Project_Tech_HVA/blob/master/images/SwiftScan%203%20feb.%202021%2013.34.jpg[snelle schets van mijn concept]
+
+# Week 2
+## Git strategie
+Mijn git strategie is als volgt: per commit zal ik een duidelijke naam meegeven wat er in de commit gebeurt. DIt push ik dan in de branch 'Master' om eventuele fouten te voorkomen. Omdat ik deze repo als enige update zal hier geen probleem in komen. Mijn idee is om projects te gebruiken, omdat ik de issues gelijk zelf al op kan lossen.
