@@ -1,9 +1,9 @@
 # Inhoudsopgave:
 https://github.com/ROEL2407/Project_Tech_HVA/wiki/Project-Tech#Week-2[Week 2 tester]
 
-#Week-1[Week 1]
 
-[Week 2](#-Week-2)
+
+[Week 2](#Week-2)
 
 [Week 3](#-Week-3)
 
