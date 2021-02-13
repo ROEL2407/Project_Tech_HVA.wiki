@@ -5,6 +5,7 @@ https://github.com/ROEL2407/Project_Tech_HVA/wiki/Project-Tech#-Week-2[Week 2]
 [Week 2](#-Week-2)
 
 [Week 3](#-Week-3)
+
 # Week 1
 
 In week 1 heb ik kennis gemaakt met het blok en zijn vakken. Hiervoor heb ik al wat voorbereiding gedaan zoals de terminal werkend krijgen met Ubuntu, dit GitHub account gekoppeld en Node geïnstalleerd.
