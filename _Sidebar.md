@@ -2,7 +2,7 @@
 Ideas & Concept<br />
 Job Stories<br />
 Requirements<br />
-Interface<br />
+[Interface](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Interface)<br />
 Design & Styling<br />
 [Codeplan](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Front-end:-Codeplan)
 
