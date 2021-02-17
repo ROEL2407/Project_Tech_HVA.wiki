@@ -1,44 +1,30 @@
-**Concept**
-Ideas & Concept
-
-Job Stories
-
-Requirements
-
-Interface
-
-Design & Styling
-
+### **Concept**<br />
+Ideas & Concept<br />
+Job Stories<br />
+Requirements<br />
+Interface<br />
+Design & Styling<br />
 [Codeplan](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Front-end:-Codeplan)
 
-**Configuration**
-Version Control
-
-Text Editor
-
-Command Line
-
-Coding standards
-
-Linters
-
+### **Configuration**
+Version Control<br />
+Text Editor<br />
+Command Line<br />
+Coding standards<br />
+Linters<br />
 Deployment
 
-**Server-side**
-Templating engine
-
+### **Server-side**<br />
+Templating engine<br />
 Database structure
 
-**Client-side**
-JavaScript concepts
-
+### **Client-side**<br />
+JavaScript concepts<br />
 Component
 
-**Meta**
-Feedback
-
-Progress
-
+### **Meta**<br />
+Feedback<br />
+Progress<br />
 Resources
 
 
