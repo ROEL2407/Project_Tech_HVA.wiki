@@ -13,3 +13,5 @@ Op deze pagina laat ik zien hoe mijn feature opgedeeld is in HTML (het geraamte)
 Tussen de schermen zullen de witte vlakken (te zien in de eerste en tweede afbeelding ) uit en in faden.
 <img src="https://github.com/ROEL2407/Project_Tech_HVA/blob/master/images/codeplan/css%20sketches/Tekengebied%201-100.jpg" alt="foto van scherm 1" width="400">
 <img src="https://github.com/ROEL2407/Project_Tech_HVA/blob/master/images/codeplan/css%20sketches/Tekengebied%202-100.jpg" alt="foto van scherm 2" width="400">
+
+nadat de vraag is gekozen en het antwoord is gegeven, zal het witte vlak en de opacity op de chat verdwijnen en krijgt de gebruiker de chat te zien. Het vlak zal vervolgens niet terug komen telkens.
