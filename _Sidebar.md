@@ -9,7 +9,7 @@ Interface
 
 Design & Styling
 
-[Front-end: Codeplan] https://github.com/ROEL2407/Project_Tech_HVA/wiki/Front-end:-Codeplan
+[Front-end: Codeplan]: https://github.com/ROEL2407/Project_Tech_HVA/wiki/Front-end:-Codeplan
 
 **Configuration**
 Version Control
