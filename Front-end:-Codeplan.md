@@ -1,0 +1,1 @@
+Op deze pagina laat ik zien hoe mijn feature opgedeeld is in html (het geraamte), css(styling) en javascript (handelingen)  
