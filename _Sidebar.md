@@ -7,7 +7,7 @@
 [Codeplan](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Front-end:-Codeplan)
 
 ### **Configuration**
-Version Control]()<br />
+Version Control<!--]()--><br />
 [Text Editor](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Text-editor)<br />
 [Command Line]()<br />
 [Coding standards]()<br />
