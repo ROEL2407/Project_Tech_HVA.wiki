@@ -1,1 +1,1 @@
-Welkom op mijn wiki voor Project Tech! Hierin zal ik per week beschrijven wat ik voor een vak heb gedaan.
+Dit is mijn Wiki voor mijn feature. Hierin zal ik door middel van een aantal koppen beschrijven hoe in tot mijn feature gekomen ben, wat ik gebruik om tot mijn feature te komen en waarom ik deze keuzes gemaakt heb.
