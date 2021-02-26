@@ -9,22 +9,22 @@
 ### **Configuration**
 Version Control<!--]()--><br />
 [Text Editor](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Text-editor)<br />
-[Command Line]()<br />
-[Coding standards]()<br />
-Linters]()<br />
-Deployment]()
+[Command Line<!--]()--><br />
+[Coding standards<!--]()--><br />
+Linters<!--]()--><br />
+Deployment<!--]()-->
 
 ### **Server-side**<br />
 [Templating engine](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Templating-engine)<br />
-Database structure]()
+Database structure<!--]()-->
 
 ### **Client-side**<br />
-JavaScript concepts]()<br />
-Component]()
+JavaScript concepts<!--]()--><br />
+Component<!--]()-->
 
 ### **Meta**<br />
-Feedback]()<br />
-Progress]()<br />
-Resources]()
+Feedback<!--]()--><br />
+Progress<!--]()--><br />
+Resources<!--]()-->
 
 
