@@ -1,1 +1,9 @@
 # Ideas & Concept
+
+Door middel van mijn [job stories](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Job-Stories) kreeg ik verschillende ideeën zoals het kunnen customizen van je account en je interesses kunnen toevoegen aan je account. Echter vond ik het idee van een soort ice-breaker vraag leuker aangezien dat vrij origineel is.
+
+Hier ben ik toen gaan bedenken wat het makkelijkste was voor een gebruiker. Er kan 1 vraag gelijk weergegeven worden maar daarmee kan je krijgen dat de gebruikers die gematched zijn helemaal geen raakvlak krijgen, waardoor de feature nutteloos is. Hierdoor heb ik gekozen om een set van 5 verschillende vragen neer te zetten zodat degene die als eerst de vraag kiest, de keuze krijgt om misschien al een raakvlak van zichzelf te vinden. 
+
+Vervolgens zat ik na te denken hoe de gebruiker het antwoord kan geven. Een invulveld is een leuk idee maar je kan mensen hebben die nutteloze dingen hierin gaan zetten, wat niet gewild is. Daarom dat ik gekozen heb voor 2 statische antwoorden per vraag. Hierdoor kunnen de gebruikers sneller een raakvlak hebben en krijg je geen onzinnige antwoorden, waardoor de match alweer op de klippen kan lopen in plaats van verder groeien naar een vriendschap of misschien meer.
+
+Mijn uiteindelijke interface voor dit concept vindt u [hier](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Interface). 
