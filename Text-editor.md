@@ -8,6 +8,7 @@ Hierbij heb ik extensions gedownload:
 * Remote - WSL (om mijn files te kunnen bereiken van mijn feature)
 * Beautify (om code netjes in te laten springen en eruit te laten zien om nette code te krijgen)
 * GitHub (om de integratie met GitHub goed te laten verlopen)
+
 ![De extenties die ik heb toegevoegd](https://github.com/ROEL2407/Project_Tech_HVA/blob/master/images/ext.PNG)
 
 Daarnaast heb ik een zwart color theme omdat ik vindt dat het de code meer eruit laat springen en zodat ik dus daar meer mijn focus op kan leggen.
