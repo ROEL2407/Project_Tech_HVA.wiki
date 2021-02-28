@@ -15,4 +15,4 @@ Daarnaast heb ik een zwart color theme omdat ik vindt dat het de code meer eruit
 
 ![De uitstraling van het gekozen color theme](https://github.com/ROEL2407/Project_Tech_HVA/blob/master/images/colortheme.PNG)
 
-De settings in settings.json heb ik nog niet aangepast simpel omdat ik nergens problemen mee heb gehad. Hetzelfde geldt voor de CLI's en configurations.
+De settings in settings.json heb ik (nog) niet aangepast simpel omdat ik nergens problemen mee heb gehad. Hetzelfde geldt voor de CLI's en configurations.
