@@ -9,6 +9,6 @@ Hierbij heb ik extensions gedownload:
 * Beautify (om code netjes in te laten springen en eruit te laten zien om nette code te krijgen)
 * GitHub (om de integratie met GitHub goed te laten verlopen)
 
-Daarnaast heb ik een zwart color theme omdat ik dit simpel de code meer eruit te laten springen en zodat ik dus daar meer mijn focus op kan leggen.
+Daarnaast heb ik een zwart color theme omdat ik vindt dat het de code meer eruit laat springen en zodat ik dus daar meer mijn focus op kan leggen.
 
 De settings in settings.json heb ik nog niet aangepast simpel omdat ik nergens problemen mee heb gehad. Hetzelfde geldt voor de CLI's en configurations.
