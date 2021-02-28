@@ -11,7 +11,7 @@ Hierbij heb ik extensions gedownload:
 
 ![De extenties die ik heb toegevoegd](https://github.com/ROEL2407/Project_Tech_HVA/blob/master/images/ext.PNG)
 
-Daarnaast heb ik een zwart color theme omdat ik vindt dat het de code meer eruit laat springen en zodat ik dus daar meer mijn focus op kan leggen.
+Daarnaast heb ik een zwart color theme, Monokai, gekozen omdat ik vindt dat het de code meer eruit laat springen en zodat ik dus daar meer mijn focus op kan leggen.
 
 ![De uitstraling van het gekozen color theme](https://github.com/ROEL2407/Project_Tech_HVA/blob/master/images/colortheme.PNG)
 
