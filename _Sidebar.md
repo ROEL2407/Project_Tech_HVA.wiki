@@ -15,7 +15,6 @@ Coding standards<!--]()--><br />
 Deployment<!--]()-->
 
 ### **Server-side**<br />
-<hr/>
 [Templating engine](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Templating-engine)<br />
 Database structure<!--]()-->
 
