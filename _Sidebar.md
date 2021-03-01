@@ -1,5 +1,4 @@
 ### **Concept**<br />
-<hr />
 [Ideas & Concept](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Ideas-&-Concept)<br />
 [Job Stories](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Job-Stories)<br />
 [Requirements](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Requirements)<br />
@@ -8,7 +7,6 @@
 [Codeplan](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Front-end:-Codeplan)
 
 ### **Configuration**
-<hr />
 Version Control<!--]()--><br />
 [Text Editor](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Text-editor)<br />
 [Command Line](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Command-Line)<br />
@@ -17,17 +15,15 @@ Coding standards<!--]()--><br />
 Deployment<!--]()-->
 
 ### **Server-side**<br />
-<hr />
+<hr/>
 [Templating engine](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Templating-engine)<br />
 Database structure<!--]()-->
 
 ### **Client-side**<br />
-<hr />
 JavaScript concepts<!--]()--><br />
 Component<!--]()-->
 
 ### **Meta**<br />
-<hr />
 Feedback<!--]()--><br />
 Progress<!--]()--><br />
 Resources<!--]()-->
