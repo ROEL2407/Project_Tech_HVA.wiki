@@ -11,8 +11,8 @@ De variabelen die binnen een JavaScript-functie zijn gedeclareerd, noemen we lok
 
 **Voorbeeld:**<br />
 `
-function MyFunction() {
-var aantal = 10;
+function MyFunction() {  
+var aantal = 10;  
 }
 `
 
@@ -22,8 +22,8 @@ Een variabel die buiten een functie wordt gedeclareerd, noemen we globale scope.
 
 **Voorbeeld:**<br />
 `
-var naam = "Sjaakie";
-function MyFunction() {
-var aantal = 10;
+var naam = "Sjaakie";  
+function MyFunction() {  
+var aantal = 10;  
 }
 `
