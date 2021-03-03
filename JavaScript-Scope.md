@@ -34,5 +34,5 @@ var aantal = 10;
 
 Var naam is dus hier een globale variabel omdat deze niet in de fuctie myFunction staat.
 
-**Bronvermelding:**
+**Bronvermelding:**<br />
 JavaScript Scope. (z.d.). https://www.w3schools.com/js/js_scope.asp. Geraadpleegd op 3 maart 2021, van [https://www.w3schools.com/js/js_scope.asp](https://www.w3schools.com/js/js_scope.asp)
