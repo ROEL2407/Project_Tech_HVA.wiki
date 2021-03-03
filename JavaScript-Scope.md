@@ -11,7 +11,5 @@ De variabelen die binnen een JavaScript-functie zijn gedeclareerd, noemen we loc
 
 **Voorbeeld:**<br />
 `function MyFunction() {
-
 var aantal = 10;
-
 }`
