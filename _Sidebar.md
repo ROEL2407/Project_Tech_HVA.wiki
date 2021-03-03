@@ -4,8 +4,9 @@
 [Requirements](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Requirements)<br />
 [Interface](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Interface)<br />
 [Design & Styling](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Design-&-Styling)<br />
-[Codeplan](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Front-end:-Codeplan)
-[Scope](https://github.com/ROEL2407/Project_Tech_HVA/wiki/JavaScript-Scope)
+[Codeplan](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Front-end:-Codeplan)<br />
+[Scope](https://github.com/ROEL2407/Project_Tech_HVA/wiki/JavaScript-Scope)<br />
+[Context](https://github.com/ROEL2407/Project_Tech_HVA/wiki/JavaScript-Context)
 
 ### **Configuration**
 Version Control<!--]()--><br />
