@@ -12,10 +12,12 @@ De variabelen die binnen een JavaScript-functie zijn gedeclareerd, noemen we lok
 **Voorbeeld:**
 
 ```JavaScript  
-function MyFunction() {  
+function myFunction() {  
 var aantal = 10;  
 }
 ```
+
+Var aantal is dus in de functie myFunction een lokale variabel.
 
 ## Globale scope
 
@@ -30,3 +32,4 @@ var aantal = 10;
 }
 ```
 
+Var naam is dus hier een globale variabel omdat deze niet in de fuctie myFunction staat.
