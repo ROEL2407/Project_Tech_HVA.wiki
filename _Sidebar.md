@@ -1,11 +1,13 @@
-### **Concept**<br />
+### **Concept**📏✏️<br />
+<hr>
 [Ideas & Concept](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Ideas-&-Concept)<br />
 [Job Stories](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Job-Stories)<br />
 [Requirements](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Requirements)<br />
 [Interface](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Interface)<br />
 [Design & Styling](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Design-&-Styling)
 
-### **Configuration**
+### **Configuration**✔️<br />
+<hr>
 Version Control<!--]()--><br />
 [Text Editor](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Text-editor)<br />
 [Command Line](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Command-Line)<br />
@@ -13,15 +15,18 @@ Coding standards<!--]()--><br />
 [Linters](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Linters)<br />
 Deployment<!--]()-->
 
-### **Server-side**<br />
+### **Server-side**📤<br />
+<hr>
 [Templating engine](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Templating-engine)<br />
 Database structure<!--]()-->
 
-### **Client-side**<br />
+### **Client-side**📥<br />
+<hr>
 JavaScript concepts<!--]()--><br />
 Component<!--]()-->
 
-### **Frontend**<br />
+### **Frontend**📕<br />
+<hr>
 [Codeplan](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Front-end:-Codeplan)<br />
 [Scope](https://github.com/ROEL2407/Project_Tech_HVA/wiki/JavaScript-Scope)<br />
 [Context](https://github.com/ROEL2407/Project_Tech_HVA/wiki/JavaScript-Context)
