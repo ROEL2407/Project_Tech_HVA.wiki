@@ -3,10 +3,7 @@
 [Job Stories](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Job-Stories)<br />
 [Requirements](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Requirements)<br />
 [Interface](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Interface)<br />
-[Design & Styling](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Design-&-Styling)<br />
-[Codeplan](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Front-end:-Codeplan)<br />
-[Scope](https://github.com/ROEL2407/Project_Tech_HVA/wiki/JavaScript-Scope)<br />
-[Context](https://github.com/ROEL2407/Project_Tech_HVA/wiki/JavaScript-Context)
+[Design & Styling](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Design-&-Styling)
 
 ### **Configuration**
 Version Control<!--]()--><br />
@@ -24,9 +21,8 @@ Database structure<!--]()-->
 JavaScript concepts<!--]()--><br />
 Component<!--]()-->
 
-### **Meta**<br />
-Feedback<!--]()--><br />
-Progress<!--]()--><br />
-Resources<!--]()-->
-
+### **Frontend**<br />
+[Codeplan](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Front-end:-Codeplan)<br />
+[Scope](https://github.com/ROEL2407/Project_Tech_HVA/wiki/JavaScript-Scope)<br />
+[Context](https://github.com/ROEL2407/Project_Tech_HVA/wiki/JavaScript-Context)
 
