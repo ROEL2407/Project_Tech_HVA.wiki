@@ -18,7 +18,7 @@ Deployment<!--]()-->
 ### **Server-side**📤
 
 [Templating engine](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Templating-engine)<br />
-Database structure<!--]()-->
+[Database structure](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Database)
 
 ### **Client-side**📥
 
