@@ -29,5 +29,6 @@ Component<!--]()-->
 
 [Codeplan](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Front-end:-Codeplan)<br />
 [Scope](https://github.com/ROEL2407/Project_Tech_HVA/wiki/JavaScript-Scope)<br />
-[Context](https://github.com/ROEL2407/Project_Tech_HVA/wiki/JavaScript-Context)
+[Context](https://github.com/ROEL2407/Project_Tech_HVA/wiki/JavaScript-Context)<br />
+[Hoisting](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Hoisting)
 
