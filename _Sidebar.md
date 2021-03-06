@@ -27,7 +27,7 @@ Component<!--]()-->
 
 ### **Frontend**📕
 
-[Progressive Enhancement](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Progressive-Enhancement)
+[Progressive Enhancement](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Progressive-Enhancement)<br />
 [Codeplan](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Front-end:-Codeplan)<br />
 [Scope](https://github.com/ROEL2407/Project_Tech_HVA/wiki/JavaScript-Scope)<br />
 [Context](https://github.com/ROEL2407/Project_Tech_HVA/wiki/JavaScript-Context)<br />
