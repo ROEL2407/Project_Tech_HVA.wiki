@@ -20,11 +20,6 @@ Deployment<!--]()-->
 [Templating engine](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Templating-engine)<br />
 [Database structure](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Database)
 
-### **Client-side**📥
-
-JavaScript concepts<!--]()--><br />
-Component<!--]()-->
-
 ### **Frontend**📕
 
 [Progressive Enhancement](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Progressive-Enhancement)<br />
