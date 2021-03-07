@@ -6,4 +6,6 @@ Hier ben ik toen gaan bedenken wat het makkelijkste was voor een gebruiker. Er k
 
 Vervolgens zat ik na te denken hoe de gebruiker het antwoord kan geven. Een invulveld is een leuk idee maar je kan mensen hebben die nutteloze dingen hierin gaan zetten, wat niet gewild is. Daarom dat ik gekozen heb voor 2 statische antwoorden per vraag. Hierdoor kunnen de gebruikers sneller een raakvlak hebben en krijg je geen onzinnige antwoorden, waardoor de match alweer op de klippen kan lopen in plaats van verder groeien naar een vriendschap of misschien meer.
 
+Daarnaast kan een admin ook een vraag toevoegen aan de lijst. Dit gebeurt op een andere pagina waar alleen de admins bij kunnen.
+
 Mijn uiteindelijke interface voor dit concept vindt u [hier](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Interface). 
