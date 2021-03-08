@@ -12,3 +12,5 @@ Daarnaast kan een admin ook een vraag toevoegen aan de lijst. Dit gebeurt op een
 Mijn uiteindelijke interface voor dit concept vindt u [hier](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Interface). 
 ## Fruitz
 Een app die ook gebruik maakt van deze feature is Fruitz. Fruitz is een dating app die gebruik maakt van 4 soorten fruit waarmee een gebruiker zich kan identificeren. Daarnaast, als er een match is, wordt er gebruik gemaakt van een set aan vragen waar antwoord op gegeven kan worden. In vergelijking lijken mijn feature en Fruitz hetzelfde. Het enige dat mijn feature met die van Fruitz scheidt is de set vragen aangezien mijn feature meer voor vriendschap is en die van Fruitz voor veel meer zoals dates.
+
+![Voorbeeld van de Fruitz app](https://github.com/ROEL2407/Project_Tech_HVA/blob/master/images/fruitz-app.png)
