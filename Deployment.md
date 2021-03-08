@@ -11,6 +11,7 @@ Daarna ben ik gaan kijken naar Heroku, op het eerste gezicht zag dit er makkelij
 Vervolgens ben ik gaan kijken hoe de connectie met de CLI werkt. Een medestudent vertelde mij dat ze het zo had gedaan maar ik kwam, met de hulp van haar, hier alsnog niet echt uit. Ik liep vast op het feit dat in de Ubuntu en de VS Code Shells ik niet kon inloggen, vervolgens heb ik de Windows powerShell erbij gepakt waar ik wel kon inloggen. Hier zou een map aangemaakt moeten worden waar ik mijn feature in kon klonen. Deze map bestond daar helemaal niet. Wat mij uiteindelijk duidelijk werd was dat deze map zelf aangemaakt moest worden. De student waar ik hierover overleg mee had, heeft een mac dus het ging net allemaal wat anders bij mijn windows pc. 
 
 Uiteindelijk werd het duidelijk voor mij dat via de terminal niet ging werken. Ik kon via de opdrachtprompt niet gemakkelijk bij mijn files komen:
+
 ![een error die ik te zien kreeg binnen mijn opdrachtenprompt](https://github.com/ROEL2407/Project_Tech_HVA/blob/master/images/tempsnip.png)
 
 Hierna heb ik online naar een artikel gezocht die mij kon helpen Heroku te runnen via Github. Ik kwam op [dit artikel](https://www.freecodecamp.org/news/how-to-deploy-a-nodejs-app-to-heroku-from-github-without-installing-heroku-on-your-machine-433bec770efe/#:~:text=Open%20Deploy%20tab%20and%20scroll,to%20access%20your%20GitHub%20account.) uit.
