@@ -8,4 +8,4 @@ Daarna ben ik gaan kijken naar Heroku, op het eerste gezicht zag dit er makkelij
 
 ![Melding op de pagina van mijn heroku app](https://github.com/ROEL2407/Project_Tech_HVA/blob/master/images/heroku1.PNG)
 
-Vervolgens ben ik gaan kijken hoe de connectie met de CLI werkt. Een medestudent zei tegen mij dat ze het zo had gedaan maar ik  kwam, met de hulp van haar, hier alsnog niet echt uit.
+Vervolgens ben ik gaan kijken hoe de connectie met de CLI werkt. Een medestudent vertelde mij dat ze het zo had gedaan maar ik kwam, met de hulp van haar, hier alsnog niet echt uit.
