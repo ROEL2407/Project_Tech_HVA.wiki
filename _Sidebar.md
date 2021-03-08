@@ -10,7 +10,7 @@
 
 [Text Editor](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Text-editor)<br />
 [Command Line](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Command-Line)<br />
-[Linters](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Linters)<br />
+[Linters](https://github.com/ROEL2407/Project_Tech_HVA/wiki/Linters-&-Formatters)<br />
 [Deployment]()
 
 ### **Server-side**📤
