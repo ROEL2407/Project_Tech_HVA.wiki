@@ -7,7 +7,10 @@ Functiondetection wordt over het algemeen gebruikt om te bepalen of browsers mod
 
 Speciale aandacht moet worden besteed aan toegankelijkheid. Waar mogelijk moeten aanvaardbare alternatieven worden geboden.
 
-Progressive Enhancement(PE) is het principe van beginnen met een rotsvaste basis en vervolgens verbeteringen toevoegen als je weet dat bepaalde bezoekende user-agents de verbeterde ervaring aankunnen. Graceful Degradation(GD) is hieraan gerelateerd, maar is niet hetzelfde en wordt vaak gezien als de tegenovergestelde richting van Progressive Enhancement. In werkelijkheid zijn beide benaderingen goed en kunnen ze elkaar vaak aanvullen. PE wordt als een betere methode beschouwd dan GD, omdat PE de neiging heeft om een ​​groter aantal potentiële problemen aangeeft. 
+Progressive Enhancement(PE) is het principe van beginnen met een rotsvaste basis en vervolgens verbeteringen toevoegen als je weet dat bepaalde bezoekende user-agents de verbeterde ervaring aankunnen. Graceful Degradation(GD) is hieraan gerelateerd, maar is niet hetzelfde en wordt vaak gezien als de tegenovergestelde richting van Progressive Enhancement. In werkelijkheid zijn beide benaderingen goed en kunnen ze elkaar vaak aanvullen. PE wordt als een betere methode beschouwd dan GD, omdat PE de neiging heeft om een ​​groter aantal potentiële problemen aangeeft.
+
+## Webfonts
+een voorbeeld van Progressive Enhancement is webfonts. Webfonts zijn een goede manier om je website op te fleuren, maar wanneer de gebruiker zich op een traag netwerk met een zware site bevindt, verslechtert de webfont de gebruikerservaring. Zelfs in deze situatie moet het systeemfont worden gebruikt als terugval om inhoud weer te geven en kan het worden gewijzigd in een webfont wanneer deze kan worden ingeladen. Inhoud van een pagina weergeven is beter dan wachten op webfonts of helemaal geen pagina krijgen.
 
 Bronvermelding:
 
