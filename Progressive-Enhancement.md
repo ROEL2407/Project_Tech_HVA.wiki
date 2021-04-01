@@ -7,7 +7,7 @@ Functiondetection wordt over het algemeen gebruikt om te bepalen of browsers mod
 
 Speciale aandacht moet worden besteed aan toegankelijkheid. Waar mogelijk moeten aanvaardbare alternatieven worden geboden.
 
-Progressive Enhancement(PE) is het principe van beginnen met een rotsvaste basis en vervolgens verbeteringen toevoegen als je weet dat bepaalde bezoekende user-agents de verbeterde ervaring aankunnen. Graceful Degradation(GD) is gerelateerd, maar is niet hetzelfde en wordt vaak gezien als de tegenovergestelde richting van progressieve verbetering. In werkelijkheid zijn beide benaderingen valide en kunnen ze elkaar vaak aanvullen. PE wordt als een betere methode beschouwd dan GD, omdat PE de neiging heeft om een ​​groter aantal potentiële problemen als uitgangspunt te bestrijken. 
+Progressive Enhancement(PE) is het principe van beginnen met een rotsvaste basis en vervolgens verbeteringen toevoegen als je weet dat bepaalde bezoekende user-agents de verbeterde ervaring aankunnen. Graceful Degradation(GD) is hieraan gerelateerd, maar is niet hetzelfde en wordt vaak gezien als de tegenovergestelde richting van Progressive Enhancement. In werkelijkheid zijn beide benaderingen goed en kunnen ze elkaar vaak aanvullen. PE wordt als een betere methode beschouwd dan GD, omdat PE de neiging heeft om een ​​groter aantal potentiële problemen aangeeft. 
 
 Bronvermelding:
 
