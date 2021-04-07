@@ -20,7 +20,7 @@ Het andere deel van mijn feature is een set aan icebreaker vragen. Deze vragen w
 
 Mede als oplossing voor dit probleem het ik een pagina gemaakt waar vragen aan de icebreaker lijst toegevoegd kan worden. Dit werkt qua javascript alleen op de server side waardoor dit geen problemen geeft met de Progressive Enhancement.
 
-Bronvermelding:
+# Bronvermelding:
 
 Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. [https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
 
