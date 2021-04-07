@@ -25,3 +25,5 @@ Mede als oplossing voor dit probleem het ik een pagina gemaakt waar vragen aan d
 Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. [https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
 
 Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2020, 15 september). MDN. [https://developer.mozilla.org/en-US/Docs/Glossary/Progressive_Enhancement](https://developer.mozilla.org/en-US/Docs/Glossary/Progressive_Enhancement)
+
+freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
